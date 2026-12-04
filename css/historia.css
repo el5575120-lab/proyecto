@@ -1,0 +1,136 @@
+
+/* CONFIGURACIÓN GENERAL */
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:#242424;background:#fff;font-size:14px;line-height:1.65}
+a{text-decoration:none}
+
+/* MENÚ DE NAVEGACIÓN */
+.navbar{width:100%;min-height:68px;background:#101010;position:relative;z-index:100}
+.nav-container{width:min(1140px,92%);min-height:68px;margin:auto;display:flex;align-items:center;justify-content:space-between;gap:25px}
+.logo{display:flex;align-items:center;flex-shrink:0}
+.logo img{display:block;width:145px;max-height:58px;object-fit:contain}
+.nav-links{display:flex;align-items:center;justify-content:center;gap:22px}
+.nav-links a{color:#fff;font-size:13px;font-weight:500;white-space:nowrap;transition:.2s}
+.nav-links a:link,.nav-links a:visited{color:#fff}
+.nav-links a:hover,.nav-links a:focus,.nav-links a.active{color:#7db928}
+.nav-links .badge-sale{color:#fff;background:#648b24;padding:8px 12px;border-radius:5px;font-weight:bold}
+.nav-links .badge-sale:hover{background:#7db928;color:#fff}
+
+/* ICONOS */
+.nav-icons,.iconos{display:flex;align-items:center;gap:18px}
+.nav-icons button,.nav-icons a,.iconos button,.iconos a{background:transparent!important;border:0!important;box-shadow:none!important;color:#fff!important;font-size:20px;text-decoration:none;padding:0;cursor:pointer;transition:color .3s}
+.nav-icons button:hover,.nav-icons a:hover,.iconos button:hover,.iconos a:hover{color:#80bb27!important}
+.nav-icons i,.iconos i{color:inherit!important}
+.iconos{gap:20px}
+.iconos .search-toggle,.iconos .icon-btn{display:flex;align-items:center;justify-content:center;line-height:1}
+.iconos .search-toggle:hover,.iconos .icon-btn:hover{color:#fff}
+
+/* BANNER */
+.hero{min-height:400px;width:100%;background-position:center;background-size:cover;background-repeat:no-repeat;display:flex;align-items:flex-end;justify-content:center;padding:0 20px 20px}
+.hero-overlay-box h1{color:#fff;font-size:25px;line-height:1.3;font-weight:bold;text-align:center}
+
+/* CONTENEDOR */
+.container{width:min(870px,90%);margin:0 auto}
+
+/* INTRODUCCIÓN */
+.section-intro{display:grid;grid-template-columns:1.05fr .95fr;gap:38px;align-items:start;padding:82px 0 38px}
+.col-text p,.col-central-info p,.col-puma-text p{font-size:13px;line-height:1.75;text-align:justify;margin-bottom:17px}
+.col-image img{display:block;width:100%;height:405px;object-fit:cover}
+
+/* CENTRAL DE CAFÉ */
+.section-central{width:100%;background:#f7f7f7;padding:75px 0}
+.central-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.col-central-info h2,.col-puma-text h2{color:#252525;font-size:22px;line-height:1.3;margin-bottom:35px}
+.col-central-info p{margin-bottom:25px}
+.col-central-info img{width:100%;height:240px;display:block;object-fit:cover}
+.col-timeline-box{background:#ededed;padding:25px 28px}
+.col-timeline-box ul{padding-left:18px}
+.col-timeline-box li{font-size:12px;line-height:1.65;margin-bottom:4px}
+
+/* POR QUÉ PUMA Y CERTIFICACIONES */
+.section-puma-cert{display:grid;grid-template-columns:.9fr 1.1fr;gap:40px;align-items:center;padding:78px 0}
+.col-puma-text h2{margin-bottom:12px}
+.col-puma-text h2:not(:first-child){margin-top:18px}
+.col-puma-text p{margin-bottom:0}
+.col-cert-logos{display:flex;align-items:center;justify-content:space-around;flex-wrap:wrap;gap:20px}
+.col-cert-logos img{width:28%;max-width:145px;height:145px;object-fit:contain}
+
+/* BLOQUES INFORMATIVOS */
+.section-blocks{width:min(890px,92%);margin:0 auto 65px}
+.feature-block{display:grid;grid-template-columns:1.15fr .85fr;gap:35px;align-items:center;padding:22px 40px;min-height:230px}
+.feature-block.bg-white{background:#fff}
+.feature-block.bg-gray{background:#ededed}
+.block-text h3{font-size:21px;line-height:1.3;color:#292929;margin-bottom:4px}
+.block-text h4{font-size:13px;font-weight:600;margin-bottom:8px}
+.block-text p{font-size:12px;line-height:1.7;text-align:justify}
+.block-media{display:flex;align-items:center;justify-content:center;min-width:0}
+.block-media img{display:block;width:100%;max-height:210px;object-fit:cover}
+.block-media .img-seal{width:190px;height:190px;object-fit:contain}
+
+/* CARRITO */
+.floating-cart{position:fixed;bottom:30px;right:35px;z-index:1000}
+.cart-circle{position:relative;background:#fff;color:#222;width:55px;height:55px;border-radius:50%;display:flex;justify-content:center;align-items:center;font-size:23px;box-shadow:0 3px 12px #0003}
+.cart-badge{position:absolute;bottom:-4px;right:0;background:orange;color:#fff;border-radius:50%;padding:4px 7px;font-size:10px}
+
+/* PIE DE PÁGINA */
+.footer{width:100%;background:#111;color:#fff;padding-top:90px;margin-top:50px;font-family:Arial,sans-serif}
+.footer-container{width:84%;max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr .8fr 1fr;gap:70px;padding-bottom:100px}
+.footer-col{display:flex;flex-direction:column;align-items:flex-start}
+.footer-logo{margin-bottom:15px}
+.footer-logo-img{width:115px;height:auto;object-fit:contain}
+.footer-col p{color:#fff;font-size:14px;line-height:1.5;margin:6px 0}
+.company-name{font-weight:bold;max-width:380px}
+.company-email a{color:#82bd20}
+.company-email a:hover{color:#fff}
+.rappi-badge{margin-top:18px;font-size:17px;font-weight:bold}
+.rappi-text{color:#ff302b;font-size:21px;font-style:italic}
+.social-icons{display:flex;gap:22px;margin-top:25px}
+.social-icons a{color:#fff;font-size:19px}
+.social-icons a:hover{color:#82bd20}
+
+/* ENLACES */
+.footer-title{color:#fff;font-size:17px;font-weight:bold;margin-bottom:24px}
+.footer-links{list-style:none;padding:0;margin:0}
+.footer-links li{margin-bottom:13px}
+.footer-links a{color:#fff;font-size:14px;transition:.3s}
+.footer-links a:hover{color:#82bd20}
+.reclamaciones-box{margin-top:12px}
+.reclamaciones-box img{width:100px;height:auto;object-fit:contain}
+
+/* SUSCRIPCIÓN */
+.subscribe-form{width:100%;display:flex;flex-direction:column;gap:12px}
+.subscribe-form input{width:100%;height:42px;padding:10px 14px;border:0;border-radius:4px;font-size:14px}
+.btn-enviar{width:110px;height:38px;border:0;border-radius:25px;background:#82bd20;color:#fff;font-size:14px;font-weight:bold;cursor:pointer}
+.btn-enviar:hover{background:#659817}
+
+/* CERTIFICACIONES */
+.cert-title{margin-top:38px;margin-bottom:20px}
+.certifications-grid{display:flex;align-items:center;gap:22px}
+.certifications-grid img{width:55px;height:55px;object-fit:contain}
+
+/* DERECHOS RESERVADOS */
+/* FRANJA NEGRA INFERIOR DEL FOOTER */
+.footer-bottom {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 15px 40px;
+    background: #080808;
+    text-align: center;
+    font-size: 12px;
+    color: white;
+}
+
+
+
+/* RESPONSIVE */
+@media(max-width:900px){
+.footer-container{grid-template-columns:1fr 1fr;gap:40px}
+}
+
+@media(max-width:600px){
+.footer-container{width:88%;grid-template-columns:1fr;gap:40px}
+.footer-bottom{width:88%}
+.certifications-grid{gap:15px}
+}

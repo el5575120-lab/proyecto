@@ -1,0 +1,1084 @@
+  /*
+=========================================================
+GUÍA PARA MODIFICAR ESTE CSS
+=========================================================
+- margin: margen exterior.
+- padding: espacio interior.
+- top: mover desde arriba.
+- right: mover desde la derecha.
+- bottom: mover desde abajo.
+- left: mover desde la izquierda.
+- width: ancho.
+- height: alto.
+- background-color: color de fondo.
+- color: color de letras.
+- font-size: tamaño de letras.
+- gap: separación entre elementos.
+- border-radius: esquinas redondeadas.
+- display: tipo de distribución.
+- justify-content: alineación horizontal.
+- align-items: alineación vertical.
+- @media: adaptación para celulares y tablets.
+=========================================================
+*/
+
+/* RESET GENERAL: elimina márgenes y espacios predeterminados */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* CUERPO: fondo y color general de la página */
+body {
+    background-color: #ffffff; /* Color del fondo */
+    color: #333333; /* Color de las letras */
+    overflow-x: hidden; /* Evita desplazamiento horizontal */
+}
+
+/* ENCABEZADO: barra superior */
+.header {
+    display: flex; /* Organiza los elementos en fila */
+    justify-content: space-between; /* Distribuye los elementos horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    padding: 12px 40px; /* Espacio interior: arriba/abajo y lados */
+    background-color: #0d0d0d; /* Color del encabezado */
+    position: relative; /* Posicionamiento del encabezado */
+    z-index: 100; /* Orden de superposición */
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+/* IMAGEN DEL LOGO */
+.logo-img {
+    height: 48px; /* Alto del logo */
+    width: auto; /* Ancho automático */
+    object-fit: contain; /* Mantiene la proporción */
+    display: block;
+}
+
+/* MENÚ DE NAVEGACIÓN */
+.nav-menu {
+    display: flex;
+    align-items: center;
+    gap: 20px; /* Separación entre enlaces */
+}
+
+/* ENLACES DEL MENÚ */
+.nav-link {
+    color: #ffffff; /* Color de las letras */
+    text-decoration: none; /* Quita el subrayado */
+    font-size: 0.9rem; /* Tamaño de letra */
+    font-weight: 500; /* Grosor de letra */
+    transition: color 0.3s ease; /* Suavidad del cambio de color */
+}
+
+/* COLOR DEL MENÚ AL PASAR EL CURSOR */
+.nav-link:hover {
+    color: #7ec242;
+}
+
+/* BOTÓN DE OFERTAS */
+.btn-sale {
+    background-color: #7ec242; /* Fondo del botón */
+    color: #ffffff; /* Letras blancas */
+    padding: 4px 12px; /* Espacio interior */
+    border-radius: 4px; /* Esquinas redondeadas */
+    font-weight: 700;
+    font-size: 0.85rem;
+}
+
+/* EFECTO DEL BOTÓN DE OFERTAS */
+.btn-sale:hover {
+    background-color: #6ba837;
+    color: #ffffff;
+}
+
+/* ICONOS DEL ENCABEZADO */
+.nav-icons {
+    display: flex;
+    align-items: center;
+    gap: 18px; /* Separación entre iconos */
+}
+
+/* BOTONES DE ICONOS */
+.icon-btn {
+    color: #ffffff;
+    font-size: 1rem;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+/* COLOR DE ICONOS AL PASAR EL CURSOR */
+.icon-btn:hover {
+    color: #7ec242;
+}
+
+/* PORTADA PRINCIPAL */
+.hero {
+    position: relative;
+    width: 100%; /* Ancho completo */
+    height: 80vh; /* Alto de la portada */
+    min-height: 450px; /* Alto mínimo */
+    background-image: url('https://images.unsplash.com/photo-1509785307050-d4066910ec1e?q=80&w=1920&auto=format&fit=crop'); /* Imagen de fondo */
+    background-size: cover; /* Cubre todo el espacio */
+    background-position: center; /* Centra la imagen */
+    display: flex;
+    justify-content: center; /* Centra horizontalmente */
+    align-items: center; /* Centra verticalmente */
+    text-align: center;
+}
+
+/* CAPA OSCURA SOBRE LA IMAGEN */
+.hero-overlay {
+    position: absolute;
+    top: 0; /* Distancia superior */
+    left: 0; /* Distancia izquierda */
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.25); /* Oscuridad de la imagen */
+}
+
+/* CONTENIDO DE LA PORTADA */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column; /* Ordena en columna */
+    align-items: center;
+    max-width: 900px; /* Ancho máximo */
+    padding: 0 20px;
+}
+
+/* TÍTULO PRINCIPAL */
+.hero-title {
+    font-size: 3.2rem; /* Tamaño del título */
+    font-weight: 900;
+    color: #ffffff;
+    letter-spacing: 1px; /* Separación entre letras */
+    text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7); /* Sombra */
+    margin-bottom: 8px; /* Espacio inferior */
+    text-transform: uppercase; /* Mayúsculas */
+}
+
+/* SUBTÍTULO */
+.hero-subtitle {
+    font-size: 1.25rem;
+    font-weight: 400;
+    color: #ffffff;
+    text-shadow: 1px 1px 6px rgba(0, 0, 0, 0.8);
+    margin-bottom: 25px; /* Separación del botón */
+}
+
+/* BOTÓN COMPRAR */
+.btn-comprar {
+    display: inline-block;
+    background-color: #7ec242;
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.95rem;
+    text-decoration: none;
+    padding: 10px 45px; /* Tamaño del botón */
+    border-radius: 50px; /* Redondeo */
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+/* EFECTO DEL BOTÓN COMPRAR */
+.btn-comprar:hover {
+    background-color: #6ba837;
+    transform: scale(1.05); /* Aumenta ligeramente el tamaño */
+}
+
+/* SECCIÓN NUESTROS PRODUCTOS */
+.products-section {
+    padding: 50px 20px 60px 20px; /* Espacio interior */
+    max-width: 1200px; /* Ancho máximo */
+    margin: 0 auto; /* Centra la sección */
+}
+
+/* TÍTULOS DE SECCIONES */
+.section-title {
+    text-align: center;
+    color: #7ec242;
+    font-size: 2rem;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+    margin-bottom: 40px; /* Espacio debajo del título */
+    text-transform: uppercase;
+}
+
+/* CUADRÍCULA DE PRODUCTOS */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* Cantidad de columnas */
+    gap: 25px; /* Separación entre productos */
+    margin-bottom: 40px;
+}
+
+/* TABLETS: dos columnas */
+@media (max-width: 992px) {
+    .products-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* CELULARES: una columna */
+@media (max-width: 576px) {
+    .products-grid {
+        grid-template-columns: repeat(1, 1fr);
+    }
+}
+
+/* TARJETA DE PRODUCTO */
+.product-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* CONTENEDOR DE IMAGEN DEL PRODUCTO */
+.product-img-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 1 / 1; /* Imagen cuadrada */
+    overflow: hidden;
+    margin-bottom: 12px;
+}
+
+/* IMAGEN DEL PRODUCTO */
+.product-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* ETIQUETA DE DESCUENTO */
+.badge-discount {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background-color: #7ec242;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    padding: 3px 6px;
+    border-radius: 2px;
+    z-index: 2;
+}
+
+/* NOMBRE DEL PRODUCTO */
+.product-title {
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #7ec242;
+    text-transform: uppercase;
+    margin-bottom: 6px;
+    line-height: 1.25;
+    min-height: 32px;
+}
+
+/* CONTENEDOR DE PRECIOS */
+.product-price {
+    display: flex;
+    align-items: center;
+    gap: 8px; /* Separación entre precios */
+    margin-bottom: 12px;
+    font-size: 1rem;
+}
+
+/* PRECIO ANTERIOR */
+.old-price {
+    color: #888888;
+    text-decoration: line-through;
+    font-size: 0.9rem;
+}
+
+/* PRECIO ACTUAL */
+.current-price {
+    color: #222222;
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+/* BOTÓN DE CADA PRODUCTO */
+.btn-product {
+    display: inline-block;
+    background-color: #7ec242;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 50px;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s ease;
+}
+
+/* EFECTO DEL BOTÓN DEL PRODUCTO */
+.btn-product:hover {
+    background-color: #6ba837;
+}
+
+/* CONTENEDOR DEL BOTÓN VER MÁS */
+.more-products-container {
+    text-align: center;
+    margin-top: 20px;
+}
+
+/* BOTÓN VER MÁS PRODUCTOS */
+.btn-more-products {
+    display: inline-block;
+    background-color: #7ec242;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 800;
+    text-decoration: none;
+    padding: 12px 35px;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* EFECTO VER MÁS */
+.btn-more-products:hover {
+    background-color: #6ba837;
+    transform: translateY(-2px); /* Sube ligeramente */
+}
+
+/* SECCIÓN TUESTA TU CAFÉ */
+.roast-section {
+    position: relative;
+    width: 100%;
+    background-image: url('https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1920&auto=format&fit=crop'); /* Imagen de fondo */
+    background-size: cover;
+    background-position: center;
+    padding: 80px 40px;
+}
+
+/* CONTENEDOR DE TEXTO Y VIDEO */
+.roast-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+/* RESPONSIVE: texto y video en columna */
+@media (max-width: 900px) {
+    .roast-container {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* CONTENIDO DE TEXTO */
+.roast-text-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+/* CENTRA EL TEXTO EN PANTALLAS PEQUEÑAS */
+@media (max-width: 900px) {
+    .roast-text-content {
+        align-items: center;
+    }
+}
+
+/* TÍTULO DE TUESTA */
+.roast-title {
+    font-size: 3rem;
+    font-weight: 900;
+    color: #ffffff;
+    line-height: 1.1;
+    text-transform: uppercase;
+    margin-bottom: 25px;
+    text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.8);
+}
+
+/* BOTÓN COTIZAR */
+.btn-cotizar {
+    display: inline-block;
+    background-color: #7ec242;
+    color: #ffffff;
+    font-size: 0.9rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 35px;
+    border-radius: 50px;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* EFECTO DEL BOTÓN COTIZAR */
+.btn-cotizar:hover {
+    background-color: #6ba837;
+    transform: scale(1.05);
+}
+
+/* CONTENEDOR DEL VIDEO */
+.roast-video-wrapper {
+    flex: 1.2;
+    width: 100%;
+}
+
+/* MARCO DEL VIDEO */
+.video-box {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 9; /* Proporción del video */
+    background-color: #000;
+    border: 6px solid #ffffff;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+/* VIDEO INSERTADO */
+.video-box iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+/* SECCIONES HISTORIA Y TOSTADURÍA */
+.info-section {
+    padding: 60px 40px;
+}
+
+/* FONDO BLANCO */
+.bg-white {
+    background-color: #ffffff;
+}
+
+/* FONDO GRIS */
+.bg-gray {
+    background-color: #f8f8f8;
+}
+
+/* CONTENEDOR DE TEXTO E IMAGEN */
+.info-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+}
+
+/* ORDEN DE TEXTO E IMAGEN */
+.info-container.reverse {
+    flex-direction: row;
+}
+
+/* RESPONSIVE: coloca contenido en columna */
+@media (max-width: 900px) {
+    .info-container, .info-container.reverse {
+        flex-direction: column !important;
+    }
+}
+
+/* COLUMNA DE TEXTO */
+.info-text {
+    flex: 1;
+}
+
+/* TÍTULO INFORMATIVO */
+.info-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #7ec242;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+/* SUBTÍTULO INFORMATIVO */
+.info-subtitle {
+    font-size: 1.05rem;
+    font-weight: 700;
+    color: #444444;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+
+/* DESCRIPCIÓN */
+.info-description {
+    font-size: 0.95rem;
+    color: #666666;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* BOTÓN VERDE */
+.btn-green {
+    display: inline-block;
+    background-color: #7ec242;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    padding: 10px 25px;
+    border-radius: 50px;
+    letter-spacing: 0.5px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+/* EFECTO DEL BOTÓN VERDE */
+.btn-green:hover {
+    background-color: #6ba837;
+    transform: translateY(-2px);
+}
+
+/* CONTENEDOR DE IMAGEN INFORMATIVA */
+.info-img-wrapper {
+    flex: 1.2;
+    width: 100%;
+}
+
+/* IMAGEN INFORMATIVA */
+.info-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 4px;
+    object-fit: cover;
+}
+
+/* SECCIÓN DISPONIBLE TAMBIÉN EN */
+.partners-section {
+    padding: 60px 20px 80px 20px;
+    background-color: #ffffff;
+    text-align: center;
+}
+
+/* TÍTULO DE SOCIOS */
+.partners-title {
+    font-size: 2rem;
+    font-weight: 800;
+    color: #7ec242;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 40px;
+}
+
+/* CONTENEDOR DE LOGOS */
+.partners-logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px; /* Separación entre logos */
+    flex-wrap: wrap;
+}
+
+/* CAJA DE CADA LOGO */
+.partner-logo-box {
+    max-width: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* IMAGEN DEL LOGO */
+.partner-logo {
+    width: 100%;
+    height: auto;
+    max-height: 70px;
+    object-fit: contain;
+}
+
+/* PIE DE PÁGINA */
+.footer {
+    background-color: #121212;
+    color: #ffffff;
+    padding-top: 60px;
+    font-size: 0.85rem;
+}
+
+/* COLUMNAS DEL PIE DE PÁGINA */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 50px 40px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.2fr; /* Cantidad y proporción de columnas */
+    gap: 50px;
+}
+
+/* RESPONSIVE DEL PIE DE PÁGINA */
+@media (max-width: 900px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+}
+
+/* COLUMNA DEL FOOTER */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+/* LOGO DEL FOOTER */
+.footer-logo-img {
+    height: 70px;
+    width: auto;
+    margin-bottom: 20px;
+}
+
+/* NOMBRE DE LA EMPRESA */
+.company-name {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+/* RUC, DIRECCIÓN Y TELÉFONO */
+.company-ruc, .company-address, .company-phone {
+    font-size: 0.85rem;
+    color: #ececec;
+    margin-bottom: 8px;
+}
+
+/* ICONO DEL TELÉFONO */
+.company-phone i {
+    color: #7ec242;
+    margin-right: 5px;
+}
+
+/* CORREO DE LA EMPRESA */
+.company-email {
+    margin-bottom: 15px;
+}
+
+/* ENLACE DEL CORREO */
+.company-email a {
+    color: #7ec242;
+    text-decoration: none;
+}
+
+/* EFECTO DEL CORREO */
+.company-email a:hover {
+    text-decoration: underline;
+}
+
+/* INSIGNIA RAPPI */
+.rappi-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+/* TEXTO RAPPI */
+.rappi-text {
+    color: #ff441f;
+    font-style: italic;
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+/* ICONOS DE REDES SOCIALES */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+/* ENLACES DE REDES SOCIALES */
+.social-icons a {
+    color: #ffffff;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+/* EFECTO DE REDES SOCIALES */
+.social-icons a:hover {
+    color: #7ec242;
+}
+
+/* TÍTULOS DEL FOOTER */
+.footer-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* ESPACIO DEL TÍTULO DE CERTIFICACIONES */
+.cert-title {
+    margin-top: 35px;
+}
+
+/* LISTA DE ENLACES */
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ENLACES DEL FOOTER */
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+/* EFECTO DE ENLACES */
+.footer-links a:hover {
+    color: #7ec242;
+}
+
+/* LIBRO DE RECLAMACIONES */
+.reclamaciones-box {
+    margin-top: 20px;
+}
+
+/* ENLACE DE RECLAMACIONES */
+.reclamaciones-box a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+/* ICONO DE RECLAMACIONES */
+.reclamaciones-box i {
+    font-size: 1.5rem;
+}
+
+/* FORMULARIO DE SUSCRIPCIÓN */
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+/* CAMPO DE CORREO */
+.subscribe-form input {
+    width: 100%;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 2px;
+    font-size: 0.85rem;
+    outline: none;
+}
+
+/* BOTÓN ENVIAR */
+.btn-enviar {
+    background-color: #7ec242;
+    color: #ffffff;
+    border: none;
+    padding: 8px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* EFECTO DEL BOTÓN ENVIAR */
+.btn-enviar:hover {
+    background-color: #6ba837;
+}
+
+/* CONTENEDOR DE CERTIFICACIONES */
+.certifications-grid {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+/* CERTIFICACIÓN GENERAL */
+.cert-item {
+    border: 1px solid #cc2c2c;
+    padding: 6px 10px;
+    border-radius: 50px;
+    font-size: 0.65rem;
+    font-weight: 700;
+    color: #dddddd;
+    text-align: center;
+}
+
+/* CERTIFICACIÓN USDA */
+.cert-usda {
+    border-color: #7ec242;
+    color: #7ec242;
+}
+
+/* CERTIFICACIÓN SPP */
+.cert-spp {
+    border-color: #e74c3c;
+    color: #e74c3c;
+}
+
+/* CERTIFICACIÓN CQI */
+.cert-cqi {
+    border-color: #f39c12;
+    color: #f39c12;
+}
+
+/* FRANJA INFERIOR DEL FOOTER */
+.footer-bottom {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 15px 40px;
+    color: #f5f5f5;
+    font-size: 0.75rem;
+}
+
+/* CARRITO FLOTANTE: posición en la esquina inferior */
+.floating-cart {
+    position: fixed;
+    bottom: 30px; /* Distancia desde abajo */
+    right: 30px; /* Distancia desde la derecha */
+    z-index: 1000;
+}
+
+/* CÍRCULO DEL CARRITO */
+.cart-circle {
+    position: relative;
+    width: 55px; /* Ancho del círculo */
+    height: 55px; /* Alto del círculo */
+    background-color: #ffffff;
+    border-radius: 50%; /* Forma circular */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    cursor: pointer;
+}
+
+/* ICONO DEL CARRITO */
+.cart-circle i {
+    color: #333333;
+    font-size: 1.3rem;
+}
+
+/* NÚMERO DEL CARRITO */
+.cart-badge {
+    position: absolute;
+    bottom: -2px;
+    right: -2px;
+    background-color: #f39c12;
+    color: #ffffff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* BUSCADOR BLANCO QUE CUBRE EL MENÚ */
+.header {
+    position: sticky; /* Mantiene el encabezado visible al desplazarse */
+    top: 0; /* Se pega a la parte superior */
+    z-index: 1000;
+    position: sticky;
+}
+
+/* PANEL BLANCO DEL BUSCADOR */
+.search-panel {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: #ffffff; /* Fondo blanco */
+    z-index: 50;
+    display: none; /* Oculto inicialmente */
+    align-items: center;
+    padding: 0 15%;
+}
+
+/* MUESTRA EL BUSCADOR CUANDO ESTÁ ACTIVO */
+.search-panel.active {
+    display: flex;
+}
+
+/* FORMULARIO DEL BUSCADOR */
+.search-panel form {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+/* CAMPO DONDE SE ESCRIBE LA BÚSQUEDA */
+.search-panel input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-size: 13px;
+    color: #333;
+    padding: 15px 0;
+}
+
+/* TEXTO DE EJEMPLO DEL BUSCADOR */
+.search-panel input::placeholder {
+    color: #999;
+}
+
+/* BOTONES DEL BUSCADOR */
+.search-panel button {
+    border: none;
+    background: transparent;
+    color: #666;
+    font-size: 17px;
+    cursor: pointer;
+    padding: 8px;
+}
+
+/* EFECTO DE LOS BOTONES DEL BUSCADOR */
+.search-panel button:hover {
+    color: #80bb27;
+}
+
+/* FONDO OSCURO DEL CARRITO */
+.cart-overlay {
+    position: fixed;
+    inset: 0; /* Ocupa toda la pantalla */
+    background: rgba(0,0,0,0.40);
+    z-index: 2000;
+    opacity: 0; /* Invisible inicialmente */
+    visibility: hidden; /* Oculto inicialmente */
+    transition: 0.3s;
+}
+
+/* MUESTRA EL FONDO OSCURO */
+.cart-overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* PANEL LATERAL DEL CARRITO */
+.cart-drawer {
+    position: fixed;
+    top: 0;
+    right: 0; /* Pegado al lado derecho */
+    width: 42%; /* Ancho del panel */
+    max-width: 650px;
+    min-width: 320px;
+    height: 100vh; /* Alto de toda la pantalla */
+    background: #fff;
+    z-index: 2001;
+    transform: translateX(100%); /* Lo mantiene fuera de la pantalla */
+    transition: transform 0.35s ease;
+    display: flex;
+    flex-direction: column;
+}
+
+/* MUESTRA EL PANEL LATERAL */
+.cart-drawer.active {
+    transform: translateX(0);
+}
+
+/* CABECERA DEL CARRITO */
+.cart-header {
+    height: 70px;
+    padding: 0 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #eee;
+}
+
+/* TÍTULO DEL CARRITO */
+.cart-header h3 {
+    font-size: 13px;
+    font-weight: 500;
+}
+
+/* BOTÓN CERRAR CARRITO */
+.cart-header button {
+    border: none;
+    background: none;
+    font-size: 23px;
+    cursor: pointer;
+    color: #555;
+}
+
+/* CONTENIDO DEL CARRITO */
+.cart-content {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+/* MENSAJE DE CARRITO VACÍO */
+.cart-empty {
+    text-align: center;
+    width: 100%;
+}
+
+/* TÍTULO DE CARRITO VACÍO */
+.cart-empty h4 {
+    font-size: 12px;
+    color: #999;
+    margin-bottom: 50px;
+}
+
+/* ICONO GRANDE DEL CARRITO VACÍO */
+.cart-empty > i {
+    font-size: 100px; /* Tamaño del icono */
+    color: #d6d6d6;
+    margin-bottom: 35px;
+}
+
+/* MENSAJE DEL CARRITO VACÍO */
+.cart-empty p {
+    font-size: 13px;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+/* BOTÓN DEL CARRITO VACÍO */
+.cart-empty button {
+    width: 85%;
+    padding: 17px;
+    border: none;
+    background: #414141;
+    color: white;
+    font-size: 11px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+/* COLOR DEL BOTÓN AL PASAR EL CURSOR */
+.cart-empty button:hover {
+    background: #7ec242;
+}
+
+/* AJUSTES DEL CARRITO PARA MÓVILES */
+@media (max-width: 600px) {
+    .cart-drawer {
+        width: 90%; /* Ocupa casi todo el ancho */
+        min-width: 0;
+    }
+}

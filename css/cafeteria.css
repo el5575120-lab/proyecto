@@ -1,0 +1,586 @@
+
+
+/* =====================================
+   CONFIGURACION GENERAL
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #222;
+    background: #fff;
+}
+
+/* =====================================
+   MENU PRINCIPAL
+===================================== */
+
+.header {
+    width: 100%;
+    height: 80px;
+    background: #101010;
+}
+
+.header-contenedor {
+    max-width: 1100px;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo img {
+    width: 105px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 23px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.menu a:hover,
+.menu a.activo {
+    color: #80bd27;
+}
+
+.menu .sale {
+    background: #5b851d;
+    padding: 9px 14px;
+    border-radius: 8px;
+    color: white;
+}
+
+
+/* ICONOS IGUALES AL INDEX */
+
+.nav-icons,
+.iconos {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.nav-icons button,
+.nav-icons a,
+.iconos button,
+.iconos a {
+    background: transparent !important;
+    border: none !important;
+    box-shadow: none !important;
+    color: white !important;
+    font-size: 20px;
+    text-decoration: none;
+    padding: 0;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.nav-icons button:hover,
+.nav-icons a:hover,
+.iconos button:hover,
+.iconos a:hover,
+.nav-icons button:focus,
+.nav-icons a:focus,
+.iconos button:focus,
+.iconos a:focus,
+.nav-icons button:active,
+.nav-icons a:active,
+.iconos button:active,
+.iconos a:active {
+    color: #80bb27 !important;
+}
+
+.nav-icons i,
+.iconos i {
+    color: inherit !important;
+}
+
+
+/* =====================================
+   PORTADA
+===================================== */
+
+.portada {
+    width: 100%;
+    height: 680px;
+    position: relative;
+    overflow: hidden;
+}
+
+.portada img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* =====================================
+   CONTENIDO PRINCIPAL
+===================================== */
+
+.contenido {
+    max-width: 1080px;
+    margin: 75px auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: stretch;
+}
+
+.texto {
+    padding: 20px 5px;
+    text-align: justify;
+}
+
+.texto p {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 23px;
+    color: #222;
+}
+
+/* =====================================
+   IMAGENES
+===================================== */
+
+.imagen {
+    width: 100%;
+    min-height: 450px;
+}
+
+.imagen img {
+    width: 100%;
+    height: 100%;
+    min-height: 450px;
+    object-fit: cover;
+    display: block;
+}
+
+/* =====================================
+   SEGUNDO CONTENIDO
+===================================== */
+
+.contenido-invertido {
+    margin-top: 0;
+    margin-bottom: 75px;
+}
+
+/* =====================================
+   DATOS DE CONTACTO
+===================================== */
+
+.datos {
+    margin-top: 65px;
+}
+
+.datos h3 {
+    font-size: 17px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.datos p {
+    margin-bottom: 8px;
+}
+
+.telefono {
+    color: #80bd27 !important;
+}
+
+.redes {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.redes a {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #f5f5ff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-decoration: none;
+    color: #80bd27;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+/* =====================================
+   PIE DE PAGINA - PUMA CAFE
+===================================== */
+
+.footer {
+    width: 100%;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 55px 25px 20px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.footer * {
+    box-sizing: border-box;
+}
+
+.footer-container {
+    width: 100%;
+    max-width: 1240px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1.15fr 1fr 1fr;
+    column-gap: 7%;
+    align-items: start;
+}
+
+.footer-col {
+    min-width: 0;
+}
+
+/* LOGO Y DATOS DE EMPRESA */
+
+.footer-logo {
+    margin-bottom: 16px;
+}
+
+.footer-logo-img {
+    display: block;
+    width: 115px;
+    height: auto;
+    object-fit: contain;
+}
+
+.footer p {
+    color: #ffffff;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.company-name {
+    font-size: 14px !important;
+    font-weight: bold;
+    margin-bottom: 9px;
+}
+
+.company-ruc,
+.company-address,
+.company-phone,
+.company-email {
+    margin-bottom: 7px;
+}
+
+.company-phone i {
+    color: #80bd20;
+    margin-right: 4px;
+}
+
+.company-email a {
+    color: #80bd20;
+    text-decoration: none;
+}
+
+.company-email a:hover {
+    text-decoration: underline;
+}
+
+/* RAPPI */
+
+.rappi-badge {
+    margin-top: 18px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.rappi-text {
+    color: #ff3b30;
+    font-size: 20px;
+    font-style: italic;
+}
+
+/* REDES SOCIALES */
+
+.social-icons {
+    display: flex;
+    gap: 18px;
+    margin-top: 24px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.social-icons a:hover {
+    color: #80bd20;
+}
+
+/* ENLACES */
+
+.footer-title {
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: bold;
+    margin: 0 0 22px;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.footer-links li {
+    margin-bottom: 13px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    font-size: 13px;
+    text-decoration: none;
+}
+
+.footer-links a:hover {
+    color: #80bd20;
+}
+
+/* LIBRO DE RECLAMACIONES */
+
+.reclamaciones-box {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.reclamaciones-box img {
+    width: 72px;
+    height: auto;
+    object-fit: contain;
+}
+
+/* FORMULARIO DE SUSCRIPCION */
+
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 38px;
+}
+
+.subscribe-form input {
+    width: 100%;
+    height: 41px;
+    border: none;
+    border-radius: 3px;
+    padding: 0 13px;
+    font-size: 13px;
+    background-color: #ffffff;
+    color: #222222;
+    outline: none;
+}
+
+.btn-enviar {
+    min-width: 110px;
+    border: none;
+    border-radius: 24px;
+    background-color: #80bd20;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 10px 30px;
+    cursor: pointer;
+}
+
+.btn-enviar:hover {
+    background-color: #6da51a;
+}
+
+/* CERTIFICACIONES */
+
+.cert-title {
+    margin-bottom: 25px;
+}
+
+.certifications-grid {
+    display: flex;
+    align-items: center;
+    gap: 26px;
+}
+
+.certifications-grid img {
+    width: 42px;
+    height: 42px;
+    object-fit: contain;
+}
+
+/* PIE DE PAGINA */
+.footer {
+    width: 100%;
+    background-color: #111111;
+    color: #ffffff;
+    padding: 55px 25px 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* COPYRIGHT - FRANJA INFERIOR */
+.footer-bottom {
+    width: calc(100% + 50px);
+    max-width: none;
+    margin: 0 0 0 -25px;
+    padding: 15px 40px;
+    background: #080808;
+    text-align: center;
+    font-size: 12px;
+    color: white;
+}
+
+.footer-bottom p {
+    color: #cccccc;
+    font-size: 12px;
+    margin: 0;
+}
+
+
+
+/* =====================================
+   RESPONSIVE - TABLETS
+===================================== */
+
+@media (max-width: 900px) {
+
+    .header {
+        height: auto;
+        padding: 15px;
+    }
+
+    .header-contenedor {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .menu {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .portada {
+        height: 450px;
+    }
+
+    .contenido {
+        margin: 40px 25px;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE - CELULARES
+===================================== */
+
+@media (max-width: 600px) {
+
+    .contenido {
+        grid-template-columns: 1fr;
+    }
+
+    .imagen {
+        min-height: 300px;
+    }
+
+    .imagen img {
+        min-height: 300px;
+    }
+
+    .portada {
+        height: 350px;
+    }
+
+    .contenido-invertido .imagen {
+        order: 1;
+    }
+
+}
+
+/* =====================================
+   RESPONSIVE - PIE DE PAGINA
+===================================== */
+
+@media (max-width: 760px) {
+
+    .footer {
+        padding: 38px 22px 20px;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .subscribe-form input {
+        max-width: 100%;
+    }
+
+   
+}
+/* CARRITO FLOTANTE */
+.floating-cart {
+    position: fixed;
+    bottom: 30px;
+    right: 35px;
+    z-index: 1000;
+}
+
+.cart-circle {
+    position: relative;
+    background: white;
+    color: #222;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    box-shadow: 0 3px 12px #0003;
+}
+
+.cart-badge {
+    position: absolute;
+    bottom: -4px;
+    right: 0;
+    background: orange;
+    color: white;
+    border-radius: 50%;
+    padding: 4px 7px;
+    font-size: 10px;
+}
+
+
+@media(max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        padding: 40px 25px;
+        gap: 35px;
+    }
+}
+

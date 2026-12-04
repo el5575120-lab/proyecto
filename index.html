@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PUMA CAFÉ - Compra Café Peruano</title>
+    <!-- Iconos FontAwesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/buscador.css">
+</head>
+<body>
+
+    <!-- Encabezado / Navegación -->
+    <header class="header">
+        <div class="logo">
+            <a href="#">
+                <img src="img/ImagologoPumaVer1_wh-1.png" alt="Puma Café Logo" class="logo-img">
+            </a>
+        </div>
+
+        <nav class="nav-menu">
+            <a href="#" class="nav-link">Inicio</a>
+            <a href="carpeta/sale.html" class="nav-link">sale</a>
+           <a href="carpeta/tienda.html" class="nav-link">tienda</a>
+            <a href="carpeta/cafeteria.html" class="nav-link">cafeteria</a>
+           <a href="carpeta/tostaduria.html" class="nav-link">tostaduria</a>
+           <a href="carpeta/contactanos.html" class="nav-link">Contáctanos</a>
+            <a href="carpeta/historia.html" class="nav-link">historia</a>
+           <a href="carpeta/blog.html" class="nav-link">blog</a>
+        </nav>
+
+        <div class="nav-icons">
+            <button type="button" class="search-toggle" aria-label="Buscar">
+    <i class="fas fa-search"></i>
+</button>
+         
+         <a href="#" class="icon-btn" id="abrirCarritoSuperior" aria-label="Carrito">
+    <i class="fas fa-shopping-cart"></i>
+</a>
+        </div>
+        <!-- BUSCADOR DESPLEGABLE -->
+<div class="search-panel" id="searchPanel">
+    <form id="searchForm">
+        <input
+            type="search"
+            id="searchInput"
+            placeholder="Buscar..."
+            autocomplete="off"
+        >
+
+        <button type="submit" aria-label="Buscar">
+            <i class="fas fa-search"></i>
+        </button>
+
+        <button type="button" id="closeSearch" aria-label="Cerrar">
+            <i class="fas fa-times"></i>
+        </button>
+    </form>
+</div>
+    </header>
+
+    <!-- Sección principal / Hero Banner -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">COMPRA CAFÉ PERUANO</h1>
+            <p class="hero-subtitle">Somos familias produciendo cafés de excelencia</p>
+            <a href="#" class="btn-comprar">COMPRAR!</a>
+        </div>
+    </section>
+
+    <!-- Sección NUESTROS PRODUCTOS -->
+    <section class="products-section">
+        <h2 class="section-title">NUESTROS PRODUCTOS</h2>
+
+        <div class="products-grid">
+
+            <!-- Producto 1 -->
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <span class="badge-discount">-10%</span>
+                    <img src="img/1 (2).jpg" alt="Pack Ruta de Calidad" class="product-img">
+                </div>
+                <h3 class="product-title">PACK RUTA DE CALIDAD</h3>
+                <div class="product-price">
+                    <span class="old-price">S/165</span>
+                    <span class="current-price">S/149</span>
+                </div>
+                <a href="#" class="btn-product">SELECCIONAR OPCIÓN</a>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <span class="badge-discount">-15%</span>
+                    <img src="img/2 (2).jpg" alt="Super Pack de Cata" class="product-img">
+                </div>
+                <h3 class="product-title">SUPER PACK DE CATA PUMA CAFÉ</h3>
+                <div class="product-price">
+                    <span class="old-price">S/290</span>
+                    <span class="current-price">S/247</span>
+                </div>
+                <a href="#" class="btn-product">SELECCIONAR OPCIÓN</a>
+            </div>
+
+            <!-- Producto 3 -->
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <span class="badge-discount">-10%</span>
+                    <img src="img/3.jpg" alt="Café Orgánico - Pack x3" class="product-img">
+                </div>
+                <h3 class="product-title">CAFÉ ORGÁNICO - PACK X3</h3>
+                <div class="product-price">
+                    <span class="old-price">S/105</span>
+                    <span class="current-price">S/95</span>
+                </div>
+                <a href="#" class="btn-product">SELECCIONAR OPCIÓN</a>
+            </div>
+
+            <!-- Producto 4 -->
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="img/4.jpg" alt="Puma Café Gourmet 1KG" class="product-img">
+                </div>
+                <h3 class="product-title">PUMA CAFÉ GOURMET - BOLSA DE 1KG</h3>
+                <div class="product-price">
+                    <span class="current-price">S/99</span>
+                </div>
+                <a href="#" class="btn-product">SELECCIONAR OPCIÓN</a>
+            </div>
+
+            <!-- Producto 5 -->
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <span class="badge-discount">-15%</span>
+                    <img src="img/5.jpg" alt="Puma Café Gourmet Promo Pack x 5" class="product-img">
+                </div>
+                <h3 class="product-title">PUMA CAFÉ GOURMET PROMO PACK X 5</h3>
+                <div class="product-price">
+                    <span class="old-price">S/175</span>
+                    <span class="current-price">S/149</span>
+                </div>
+                <a href="#" class="btn-product">SELECCIONAR OPCIÓN</a>
+            </div>
+
+            <!-- Producto 6 -->
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <img src="img/6.webp" alt="Pack Experiencia Puma Café" class="product-img">
+                </div>
+                <h3 class="product-title">PACK EXPERIENCIA PUMA CAFÉ</h3>
+                <div class="product-price">
+                    <span class="current-price">S/190</span>
+                </div>
+                <a href="#" class="btn-product">SELECCIONAR OPCIÓN</a>
+            </div>
+
+            <!-- Producto 7 -->
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <span class="badge-discount">-15%</span>
+                    <img src="img/7.jpg" alt="Puma Café Pack de Especialidad x 6" class="product-img">
+                </div>
+                <h3 class="product-title">PUMA CAFÉ PACK DE ESPECIALIDAD X 6</h3>
+                <div class="product-price">
+                    <span class="old-price">S/260</span>
+                    <span class="current-price">S/221</span>
+                </div>
+                <a href="#" class="btn-product">SELECCIONAR OPCIÓN</a>
+            </div>
+
+            <!-- Producto 8 -->
+            <div class="product-card">
+                <div class="product-img-wrapper">
+                    <span class="badge-discount">-12%</span>
+                    <img src="img/8.jpg" alt="Café Tradición - Pack x3" class="product-img">
+                </div>
+                <h3 class="product-title">CAFÉ TRADICIÓN - PACK X3</h3>
+                <div class="product-price">
+                    <span class="old-price">S/90</span>
+                    <span class="current-price">S/79</span>
+                </div>
+                <a href="#" class="btn-product">AÑADIR AL CARRITO</a>
+            </div>
+
+        </div>
+
+        <!-- Botón inferior -->
+        <div class="more-products-container">
+            <a href="#" class="btn-more-products">MÁS PRODUCTOS EN NUESTRA TIENDA VIRTUAL</a>
+        </div>
+    </section>
+    <!-- NUEVA SECCIÓN: Tuesta tu café con nosotros (Fondo de granos de café y video) -->
+    <section class="roast-section">
+        <div class="roast-container">
+            <!-- Columna de texto e izquierdo -->
+            <div class="roast-text-content">
+                <h2 class="roast-title">¡TUESTA TU<br>CAFÉ CON<br>NOSOTROS!</h2>
+                <a href="#" class="btn-cotizar">COTIZAR</a>
+            </div>
+
+            <!-- Columna del reproductor de video de YouTube -->
+            <div class="roast-video-wrapper">
+                <div class="video-box">
+                    <!-- Puedes reemplazar el iframe con tu enlace de video real de YouTube -->
+                    <iframe 
+                        src="img/videoplayback.mp4" 
+                        title="Puma Café Tostaduría" 
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- SECCIÓN: NUESTRA HISTORIA -->
+    <section class="info-section bg-white">
+        <div class="info-container">
+            <div class="info-text">
+                <h2 class="info-title">NUESTRA HISTORIA</h2>
+                <p class="info-description">
+                    Puma Café nace el 2011, con el objetivo de llevar los mejores cafés peruanos al universo de consumidores en todo el Perú, construir una cadena de suministro basado en la calidad, desarrollar un canal comercial en el mercado interno que genere cultura cafetalera de calidad.
+                </p>
+                <a href="#" class="btn-green">MÁS SOBRE NUESTRA HISTORIA</a>
+            </div>
+            <div class="info-img-wrapper">
+                <img src="img/1.jpg" alt="Nuestra Historia - Baristas Puma Café" class="info-img">
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: TOSTADURÍA PUMA -->
+    <section class="info-section bg-gray">
+        <div class="info-container reverse">
+            <div class="info-img-wrapper">
+                <img src="img/2.jpg" class="info-img">
+            </div>
+            <div class="info-text">
+                <h2 class="info-title">TOSTADURÍA PUMA</h2>
+                <h4 class="info-subtitle">Tostado realizado por profesionales y altos estándares de calidad</h4>
+                <p class="info-description">
+                    Una vez controlada toda la etapa de producción para obtener un fruto de calidad de nuestros caficultores asociados y transportarlo a Lima, el proceso de tostado en sus diferentes grados se convierte en un aspecto relevante para elevar la cadena de valor de café.
+                </p>
+                <a href="#" class="btn-green">ACERCA DE LA TOSTADURÍA</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: DISPONIBLE TAMBIÉN EN -->
+    <section class="partners-section">
+        <h2 class="partners-title">DISPONIBLE TAMBIÉN EN</h2>
+        <div class="partners-logos">
+            <!-- Vivanda Logo -->
+            <div class="partner-logo-box">
+                <img src="img/vivanda.png" alt="Vivanda" class="partner-logo">
+            </div>
+            <!-- Plaza Vea Logo -->
+            <div class="partner-logo-box">
+                <img src="img/plaza.png" alt="Plaza Vea" class="partner-logo">
+            </div>
+        </div>
+    </section>
+    <!-- PIE DE PÁGINA / FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Columna 1: Datos de la empresa -->
+            <div class="footer-col">
+                <div class="footer-logo">
+                    <img src="img/ImagologoPumaVer1_wh-1.png" alt="Puma Café Logo" class="footer-logo-img">
+                </div>
+                <p class="company-name">CENTRAL DE ORGANIZACIONES PRODUCTORAS DE CAFÉ Y CACAO DEL PERÚ - CAFE PERU</p>
+                <p class="company-ruc">RUC 20506370346</p>
+                <p class="company-address">Av. Arenales 1199, Santa Beatriz, Lima</p>
+                <p class="company-phone"><i class="fab fa-whatsapp"></i> (51) 984 247 724</p>
+                <p class="company-email"><a href="mailto:ventas@centralcafeycacao.org">ventas@centralcafeycacao.org</a></p>
+                <div class="rappi-badge">
+                    <span>Ya estamos en</span>
+                    <span class="rappi-text">Rappi</span>
+                </div>
+                <div class="social-icons">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+
+            <!-- Columna 2: Enlaces -->
+            <div class="footer-col">
+                <h3 class="footer-title">Enlaces</h3>
+                <ul class="footer-links">
+                    <li><a href="#">Mi Cuenta</a></li>
+                    <li><a href="#">Tienda</a></li>
+                    <li><a href="#">Contáctanos</a></li>
+                    <li><a href="#">Tostaduría</a></li>
+                    <li><a href="#">Cafetería</a></li>
+                    <li><a href="#">Términos y condiciones</a></li>
+                    <li><a href="#">Política de envío y cambio</a></li>
+                    <li><a href="#">Política de privacidad</a></li>
+                    <li><a href="#">Libro de reclamaciones</a></li>
+                </ul>
+                <div class="reclamaciones-box">
+                    <a href="#">
+                         <img src="img/libro.png" alt=" Logo" class="footer-logo-img">
+                        
+                    </a>
+                </div>
+            </div>
+
+            <!-- Columna 3: Suscripción y Certificaciones -->
+            <div class="footer-col">
+                <h3 class="footer-title">Subscribete al boletín</h3>
+                <form class="subscribe-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Email..." required>
+                    <button type="submit" class="btn-enviar">ENVIAR</button>
+                </form>
+
+                <h3 class="footer-title cert-title">Certificaciones</h3>
+                <div class="certifications-grid">
+                     <img src="img/usda.png" alt=" Logo" class="footer-logo-img">
+                     <img src="img/icon.png" alt=" Logo" class="footer-logo-img">
+                    <img src="img/icon2.png" alt=" Logo" class="footer-logo-img">
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; Puma Cafe 2024</p>
+        </div>
+    </footer>
+
+    
+<!-- BOTÓN FLOTANTE DEL CARRITO -->
+<div class="floating-cart">
+    <div class="cart-circle" id="abrirCarrito">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-badge" id="cartCount">0</span>
+    </div>
+</div>
+
+<!-- FONDO OSCURO -->
+<div class="cart-overlay" id="cartOverlay"></div>
+
+<!-- PANEL LATERAL DEL CARRITO -->
+<aside class="cart-drawer" id="cartDrawer">
+
+    <div class="cart-header">
+        <h3>CARRITO</h3>
+        <button id="cerrarCarrito">
+            <i class="fas fa-times"></i>
+        </button>
+    </div>
+
+    <div class="cart-content" id="cartContent">
+
+        <div class="cart-empty">
+            <h4>SU CARRITO ESTÁ VACÍO</h4>
+
+            <i class="fas fa-shopping-bag"></i>
+
+            <p>¡Comencemos a comprar!</p>
+
+            <button id="empezarComprar">
+                EMPIEZA A COMPRAR
+            </button>
+        </div>
+
+    </div>
+
+</aside>
+
+<script src="js/buscador.js"></script>
+<script src="js/carrito.js"></script>
+</body>
+</html>

@@ -1,0 +1,492 @@
+
+/* CONFIGURACIÓN GENERAL */
+/* CONFIGURACIÓN GENERAL: reglas básicas para todos los elementos. */
+* {
+    margin: 0; /* margen exterior. */
+    padding: 0; /* espacio interior. */
+    box-sizing: border-box; /* cálculo de ancho y alto. */
+}
+
+/* CUERPO: controla la letra, el fondo y el color general. */
+body {
+    font-family: Arial, Helvetica, sans-serif; /* tipo de letra. */
+    background: #ffffff; /* fondo o color de fondo. */
+    color: #222222; /* color de letras o iconos. */
+}
+
+/* ENLACES: elimina el subrayado predeterminado. */
+a {
+    text-decoration: none; /* decoración del texto. */
+}
+
+/* ENCABEZADO */
+/* ENCABEZADO: organiza logo, menú e iconos. */
+.header {
+    width: 100%; /* ancho. */
+    min-height: 68px; /* alto mínimo. */
+    background: #101010; /* fondo o color de fondo. */
+    display: flex; /* tipo de distribución. */
+    align-items: center; /* alineación vertical. */
+    justify-content: space-around; /* distribución horizontal. */
+    padding: 8px 5%; /* espacio interior. */
+    position: sticky; /* tipo de posicionamiento. */
+    top: 0; /* distancia desde arriba. */
+    z-index: 100; /* orden de superposición. */
+}
+
+/* LOGO: tamaño y ajuste de la imagen. */
+.logo img {
+    width: 90px; /* ancho. */
+    height: 55px; /* alto. */
+    object-fit: contain; /* ajuste de la imagen. */
+}
+
+/* MENÚ: organiza los enlaces y su separación. */
+.menu {
+    display: flex; /* tipo de distribución. */
+    align-items: center; /* alineación vertical. */
+    gap: 18px; /* separación entre elementos. */
+}
+
+/* ENLACES DEL MENÚ: color y tamaño de letra. */
+.menu a {
+    color: white; /* color de letras o iconos. */
+    font-size: 12px; /* tamaño de letra. */
+    transition: 0.3s; /* suavidad de los cambios. */
+}
+
+/* EFECTO DEL MENÚ: color al pasar el cursor. */
+.menu a:hover {
+    color: #79b82a; /* color de letras o iconos. */
+}
+
+/* BOTÓN DE OFERTAS: fondo, espacio y esquinas. */
+.menu .sale {
+    background: #537c20; /* fondo o color de fondo. */
+    padding: 7px 12px; /* espacio interior. */
+    border-radius: 6px; /* redondeo de esquinas. */
+}
+
+/* ENLACE ACTIVO: resalta la opción actual. */
+.menu .active {
+    color: #80bb27; /* color de letras o iconos. */
+}
+
+
+/* ICONOS IGUALES AL INDEX */
+
+.nav-icons,
+/* ESTILOS DE .iconos: modifica aquí su apariencia. */
+.iconos {
+    display: flex; /* tipo de distribución. */
+    align-items: center; /* alineación vertical. */
+    gap: 18px; /* separación entre elementos. */
+}
+
+.nav-icons button,
+.nav-icons a,
+.iconos button,
+/* ESTILOS DE .iconos a: modifica aquí su apariencia. */
+.iconos a {
+    background: transparent !important; /* fondo o color de fondo. */
+    border: none !important; /* borde. */
+    box-shadow: none !important; /* sombra. */
+    color: white !important; /* color de letras o iconos. */
+    font-size: 20px; /* tamaño de letra. */
+    text-decoration: none; /* decoración del texto. */
+    padding: 0; /* espacio interior. */
+    cursor: pointer; /* forma del cursor. */
+    transition: color 0.3s ease; /* suavidad de los cambios. */
+}
+
+
+/* ESTILOS DE .iconos a:active: modifica aquí su apariencia. */
+.iconos a:active {
+    color: #80bb27 !important; /* color de letras o iconos. */
+}
+
+.nav-icons i,
+/* ESTILOS DE .iconos i: modifica aquí su apariencia. */
+.iconos i {
+    color: inherit !important; /* color de letras o iconos. */
+}
+
+
+/* CONTENEDOR DEL BLOG */
+/* CONTENEDOR DEL BLOG: ancho, centrado y márgenes. */
+.blog-container {
+    max-width: 900px; /* ancho máximo. */
+    margin: 65px auto; /* margen exterior. */
+    padding: 0 10px; /* espacio interior. */
+}
+
+/* TÍTULO DEL BLOG: tamaño, grosor y separación. */
+.blog-container h1 {
+    font-size: 32px; /* tamaño de letra. */
+    font-weight: 500; /* grosor de letra. */
+    margin-bottom: 15px; /* margen inferior. */
+    color: #222222; /* color de letras o iconos. */
+}
+
+/* CUADRÍCULA DE NOTICIAS */
+/* CUADRÍCULA: cantidad de columnas y separación entre noticias. */
+.blog-grid {
+    display: grid; /* tipo de distribución. */
+    grid-template-columns: repeat(3, 1fr); /* cantidad y proporción de columnas. */
+    gap: 13px; /* separación entre elementos. */
+    align-items: stretch; /* alineación vertical. */
+}
+
+/* TARJETAS */
+/* TARJETA: fondo y distribución del contenido. */
+.blog-card {
+    background: #f7f7f7; /* fondo o color de fondo. */
+    display: flex; /* tipo de distribución. */
+    flex-direction: column; /* dirección de los elementos. */
+    overflow: hidden; /* contenido que sobresale. */
+    transition: 0.3s; /* suavidad de los cambios. */
+}
+
+/* EFECTO DE TARJETA: sombra y movimiento al pasar el cursor. */
+.blog-card:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15); /* sombra. */
+    transform: translateY(-3px); /* movimiento o transformación. */
+}
+
+/* IMÁGENES */
+/* IMAGEN DE NOTICIA: ancho, alto y recorte. */
+.blog-card img {
+    width: 100%; /* ancho. */
+    height: 200px; /* alto. */
+    object-fit: cover; /* ajuste de la imagen. */
+    display: block; /* tipo de distribución. */
+}
+
+/* CONTENIDO DE LAS TARJETAS */
+/* CONTENIDO DE TARJETA: espacio y organización del texto. */
+.blog-content {
+    padding: 20px; /* espacio interior. */
+    display: flex; /* tipo de distribución. */
+    flex-direction: column; /* dirección de los elementos. */
+    flex: 1;
+}
+
+/* TÍTULO DE NOTICIA: color, tamaño y separación. */
+.blog-content h2 {
+    color: #79b82a; /* color de letras o iconos. */
+    font-size: 16px; /* tamaño de letra. */
+    line-height: 1.5; /* altura de línea. */
+    margin-bottom: 12px; /* margen inferior. */
+    font-weight: bold; /* grosor de letra. */
+}
+
+/* DESCRIPCIÓN: color, tamaño y separación de líneas. */
+.blog-content p {
+    color: #222222; /* color de letras o iconos. */
+    font-size: 11px; /* tamaño de letra. */
+    line-height: 1.8; /* altura de línea. */
+    margin-bottom: 15px; /* margen inferior. */
+}
+
+/* ENLACE DE NOTICIA: color, tamaño y posición. */
+.blog-content a {
+    color: #79b82a; /* color de letras o iconos. */
+    font-size: 11px; /* tamaño de letra. */
+    margin-top: auto; /* margen superior. */
+    width: fit-content; /* ancho. */
+}
+
+/* EFECTO DEL ENLACE: cambia el color y subraya. */
+.blog-content a:hover {
+    color: #6f2215; /* color de letras o iconos. */
+    text-decoration: underline; /* decoración del texto. */
+}
+
+
+/* =========================================
+   PIE DE PAGINA IGUAL AL INDEX
+========================================= */
+
+.footer {
+    background-color: #121212;
+    color: #ffffff;
+    padding-top: 60px;
+    font-size: 0.85rem;
+    width: 100%;
+    margin-top: 0;
+}
+
+/* COLUMNAS DEL FOOTER */
+.footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px 50px 40px;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.2fr;
+    gap: 50px;
+}
+
+/* COLUMNAS */
+.footer-col {
+    display: flex;
+    flex-direction: column;
+}
+
+/* LOGO */
+.footer-logo-img {
+    height: 70px;
+    width: auto;
+    margin-bottom: 20px;
+}
+
+/* NOMBRE DE EMPRESA */
+.company-name {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+/* DATOS DE EMPRESA */
+.company-ruc,
+.company-address,
+.company-phone {
+    font-size: 0.85rem;
+    color: #ececec;
+    margin-bottom: 8px;
+}
+
+/* TELEFONO */
+.company-phone i {
+    color: #7ec242;
+    margin-right: 5px;
+}
+
+/* CORREO */
+.company-email {
+    margin-bottom: 15px;
+}
+
+.company-email a {
+    color: #7ec242;
+    text-decoration: none;
+}
+
+.company-email a:hover {
+    text-decoration: underline;
+}
+
+/* RAPPI */
+.rappi-badge {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 0.9rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.rappi-text {
+    color: #ff441f;
+    font-style: italic;
+    font-size: 1.2rem;
+    font-weight: 900;
+}
+
+/* REDES SOCIALES */
+.social-icons {
+    display: flex;
+    gap: 15px;
+}
+
+.social-icons a {
+    color: #ffffff;
+    font-size: 1rem;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #7ec242;
+}
+
+/* TITULOS */
+.footer-title {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #ffffff;
+    margin-bottom: 20px;
+}
+
+/* CERTIFICACIONES */
+.cert-title {
+    margin-top: 35px;
+}
+
+/* ENLACES */
+.footer-links {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.footer-links a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #7ec242;
+}
+
+/* LIBRO DE RECLAMACIONES */
+.reclamaciones-box {
+    margin-top: 20px;
+}
+
+.reclamaciones-box a {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: #3498db;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.9rem;
+}
+
+.reclamaciones-box img {
+    width: auto;
+    height: 70px;
+    object-fit: contain;
+}
+
+/* FORMULARIO */
+.subscribe-form {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+}
+
+.subscribe-form input {
+    width: 100%;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 2px;
+    font-size: 0.85rem;
+    outline: none;
+}
+
+/* BOTON ENVIAR */
+.btn-enviar {
+    background-color: #7ec242;
+    color: #ffffff;
+    border: none;
+    padding: 8px 30px;
+    border-radius: 50px;
+    font-weight: 700;
+    font-size: 0.8rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.btn-enviar:hover {
+    background-color: #6ba837;
+}
+
+/* CERTIFICACIONES */
+.certifications-grid {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.certifications-grid img {
+    height: 70px;
+    width: auto;
+    object-fit: contain;
+}
+
+/* FRANJA INFERIOR */
+.footer-bottom {
+    background-color: #0a0a0a;
+    text-align: center;
+    padding: 15px 40px;
+    color: #f5f5f5;
+    font-size: 0.75rem;
+}
+/* CARRITO FLOTANTE */
+.carrito-flotante {
+    position: fixed;
+    right: 30px;
+    bottom: 30px;
+    width: 60px;
+    height: 60px;
+    background-color: white;
+    color: #111;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    text-decoration: none;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    z-index: 9999;
+    transition: 0.3s;
+}
+
+.carrito-flotante:hover {
+    transform: scale(1.1);
+}
+
+.contador-carrito {
+    position: absolute;
+    right: -2px;
+    bottom: -2px;
+    background-color: #ff9800;
+    color: white;
+    font-size: 12px;
+    font-weight: bold;
+    width: 21px;
+    height: 21px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Adaptación para celulares */
+@media (max-width: 600px) {
+    .carrito-flotante {
+        width: 55px;
+        height: 55px;
+        right: 18px;
+        bottom: 20px;
+    }
+}
+/* TABLETS Y CELULARES */
+@media (max-width: 900px) {
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 0 25px 40px;
+    }
+
+}
+
+@media (max-width: 576px) {
+
+    .footer-container {
+        padding: 0 20px 35px;
+    }
+
+    .footer-bottom {
+        padding: 15px 10px;
+    }
+
+}

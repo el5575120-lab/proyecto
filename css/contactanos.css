@@ -1,0 +1,390 @@
+
+
+*
+/* CONFIGURACION GENERAL */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: #292929;
+    background: #ffffff;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* ENCABEZADO */
+.encabezado {
+    width: 100%;
+    height: 80px;
+    background: #0d0d0d;
+}
+
+.contenedor-header {
+    max-width: 1080px;
+    height: 100%;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo img {
+    width: 100px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.menu {
+      display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.menu a {
+    color: white;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #80bd22;
+}
+
+.menu .sale {
+    background: #598b24;
+    padding: 9px 13px;
+    border-radius: 8px;
+}
+
+.menu .busqueda {
+    font-size: 25px;
+}
+
+.menu .carrito {
+    font-size: 22px;
+}
+
+
+/* SECCION CONTACTANOS */
+.contacto {
+    max-width: 1080px;
+    min-height: 575px;
+    margin: auto;
+    padding-top: 77px;
+    padding-bottom: 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+}
+
+.contacto-info {
+    padding-top: 0;
+}
+
+.contacto-info h1 {
+    font-size: 52px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #292929;
+}
+
+.contacto-info p {
+    font-size: 13px;
+    margin-bottom: 29px;
+    color: #111;
+}
+
+.whatsapp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    background: #80bd20;
+    color: white;
+    width: 174px;
+    height: 34px;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 0 5px 10px #dddddd;
+    transition: 0.3s;
+}
+
+.whatsapp span {
+    font-size: 22px;
+}
+
+.whatsapp:hover {
+    background: #629719;
+    transform: translateY(-2px);
+}
+
+
+/* FORMULARIO */
+.formulario {
+    background: #eeeeee;
+    padding: 25px 24px 40px;
+    width: 100%;
+    min-height: 420px;
+}
+
+.campos {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px 12px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+}
+
+.campo label {
+    font-size: 14px;
+    margin-bottom: 8px;
+    color: #333;
+}
+
+.campo label span {
+    color: #e74c3c;
+}
+
+.campo input {
+    width: 100%;
+    height: 33px;
+    border: 1px solid #aeb6bf;
+    border-radius: 3px;
+    background: white;
+    padding: 7px;
+    outline: none;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #80bd20;
+}
+
+.mensaje {
+    margin-top: 18px;
+}
+
+.mensaje textarea {
+    width: 100%;
+    height: 72px;
+    resize: vertical;
+    border: 1px solid #aeb6bf;
+    border-radius: 3px;
+    padding: 10px;
+    outline: none;
+    font-family: Arial;
+}
+
+.privacidad {
+    font-size: 12px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+}
+
+.privacidad a {
+    color: #80bd20;
+}
+
+.formulario button {
+    background: #80bd20;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background: #63951b;
+}
+
+
+/* UBICACION */
+.ubicacion {
+    background: #f8f8f8;
+    padding: 80px 0;
+}
+
+.contenedor-ubicacion {
+    max-width: 1080px;
+    margin: auto;
+}
+
+.contenedor-ubicacion h2 {
+    font-size: 25px;
+    margin-bottom: 25px;
+    color: #292929;
+}
+
+.mapa {
+    width: 100%;
+    height: 360px;
+}
+
+.mapa iframe {
+    display: block;
+    width: 100%;
+    height: 360px;
+}
+
+
+.footer {
+    width: 100%;
+    background: #0d0d0d;
+    color: #ffffff;
+    padding-top: 75px;
+}
+
+.footer-container {
+    max-width: 1140px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.2fr 1fr 1.2fr;
+    gap: 65px;
+    padding-bottom: 80px;
+}
+
+.footer-columna h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+}
+
+.footer-columna p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.footer-columna > img {
+    width: 120px;
+    height: 85px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.footer-columna .verde {
+    color: #83bd24;
+}
+
+.footer-columna a {
+    display: block;
+    color: white;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.footer-columna a:hover {
+    color: #83bd24;
+}
+
+.reclamaciones {
+    width: 95px;
+    height: auto;
+    margin-top: 15px;
+}
+
+.boletin input {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 4px;
+    font-size: 13px;
+    margin-bottom: 12px;
+}
+
+.boletin button {
+    background: #80b927;
+    color: white;
+    border: none;
+    padding: 12px 30px;
+    border-radius: 25px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.boletin button:hover {
+    background: #66991d;
+}
+
+.footer-columna:last-child h3:nth-of-type(2) {
+    margin-top: 38px;
+}
+
+.certificaciones {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.certificaciones img {
+    width: 55px;
+    height: 55px;
+    object-fit: contain;
+}
+
+.copyright {
+    max-width: 1140px;
+    margin: auto;
+    padding: 20px;
+    background: #080808;
+    text-align: center;
+    font-size: 12px;
+    color: #ffffff;
+}
+
+
+
+/* CARRITO FLOTANTE */
+.floating-cart {
+    position: fixed;
+    bottom: 30px;
+    right: 35px;
+    z-index: 1000;
+}
+
+.cart-circle {
+    position: relative;
+    background: white;
+    color: #222;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 23px;
+    box-shadow: 0 3px 12px #0003;
+}
+
+.cart-badge {
+    position: absolute;
+    bottom: -4px;
+    right: 0;
+    background: orange;
+    color: white;
+    border-radius: 50%;
+    padding: 4px 7px;
+    font-size: 10px;
+}
+
+@media(max-width: 768px) {
+    .footer-container {
+        grid-template-columns: 1fr;
+        padding: 40px 25px;
+        gap: 35px;
+    }
+}
+

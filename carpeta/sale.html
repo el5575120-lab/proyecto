@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SALE - Puma Café</title>
+
+    <link rel="stylesheet" href="../css/buscador.css">
+    <link rel="stylesheet" href="../css/sale.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<header class="header">
+    <a href="../index.html" class="logo">
+        <img src="../img/ImagologoPumaVer1_wh-1.png" alt="Puma Café">
+    </a>
+
+    <nav class="menu">
+        <a href="../index.html">Inicio</a>
+     <a href="sale.html"  class="active">SALE</a>
+     <a href="tienda.html">Tienda</a>
+     <a href="cafeteria.html">Cafetería</a>
+     <a href="tostaduria.html">Tostaduría</a>
+     <a href="contactanos.html">Contáctanos</a>
+     <a href="historia.html">Historia</a>
+     <a href="blog.html">Blog</a>
+    </nav>
+
+    <div class="iconos">
+        <button type="button" class="search-toggle" aria-label="Buscar">
+            <i class="fas fa-search"></i>
+        </button>
+        <a href="#" class="icon-btn" aria-label="Carrito">
+            <i class="fas fa-shopping-cart"></i>
+        </a>
+    </div>
+
+    <div class="search-panel" id="searchPanel">
+        <form id="searchForm">
+            <input type="search" id="searchInput"
+                   placeholder="Buscar..." autocomplete="off">
+            <button type="submit"><i class="fas fa-search"></i></button>
+            <button type="button" id="closeSearch">
+                <i class="fas fa-times"></i>
+            </button>
+        </form>
+    </div>
+</header>
+
+<h1 class="sale-title">Sale</h1>
+
+<main class="tienda-container">
+
+    <aside class="filtros">
+
+        <section class="filtro-grupo">
+            <h3>Categoría</h3>
+            <label><input type="checkbox"> Bebidas</label>
+            <label><input type="checkbox"> Café</label>
+            <label class="subcategoria"><input type="checkbox"> Grano entero o molido</label>
+            <label><input type="checkbox"> Chocolates</label>
+            <label><input type="checkbox"> Métodos</label>
+            <label><input type="checkbox"> Sale</label>
+        </section>
+
+        <section class="filtro-grupo">
+            <h3>Línea</h3>
+            <label><input type="checkbox"> puma gold</label>
+            <label><input type="checkbox"> puma premium</label>
+            <label><input type="checkbox"> puma gourmet</label>
+            <label><input type="checkbox"> puma espresso</label>
+            <label><input type="checkbox"> promo</label>
+        </section>
+
+        <section class="filtro-grupo">
+            <h3>Perfil de calidad</h3>
+            <label><input type="checkbox"> 90 a +</label>
+            <label><input type="checkbox"> 86/89</label>
+            <label><input type="checkbox"> 83/84</label>
+        </section>
+
+        <section class="filtro-grupo">
+            <h3>Origen</h3>
+            <label><input type="checkbox"> Junín/Cusco</label>
+            <label><input type="checkbox"> Cusco</label>
+            <label><input type="checkbox"> Puno</label>
+        </section>
+
+        <section class="filtro-grupo">
+            <h3>Peso</h3>
+            <label><input type="checkbox"> 250 gr.</label>
+            <label><input type="checkbox"> 1000 gr.</label>
+        </section>
+
+    </aside>
+
+    <section class="productos" id="productos">
+        <div class="productos-grid">
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-17%</span>
+                    <img src="../img tienda/8.jpg" alt="Promo Caské">
+                </div>
+                <h2>PROMO CASKÉ SIX PACK FRUTOS DEL MONTE</h2>
+                <p class="precio"><del>S/54</del> S/45</p>
+                <button class="btn-producto agregar">AÑADIR AL CARRITO</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-20%</span>
+                    <img src="../img tienda/3.jpg" alt="Gold Selection">
+                </div>
+                <h2>PUMA CAFÉ GOLD SELECTION PROMO PACK X5</h2>
+                <p class="precio"><del>S/275</del> S/220</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-10%</span>
+                    <img src="../img tienda/5.jpg" alt="Pack Ruta de Calidad">
+                </div>
+                <h2>PACK RUTA DE CALIDAD</h2>
+                <p class="precio"><del>S/165</del> S/149</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-15%</span>
+                    <img src="../img tienda/6.jpg" alt="Super Pack de Cata">
+                </div>
+                <h2>SUPER PACK DE CATA PUMA CAFÉ</h2>
+                <p class="precio"><del>S/290</del> S/247</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-10%</span>
+                    <img src="../img tienda/2.jpg" alt="Café Orgánico">
+                </div>
+                <h2>CAFÉ ORGÁNICO - PACK X3</h2>
+                <p class="precio"><del>S/105</del> S/95</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-12%</span>
+                    <img src="../img tienda/1.jpg" alt="Café Tradición">
+                </div>
+                <h2>CAFÉ TRADICIÓN - PACK X3</h2>
+                <p class="precio"><del>S/90</del> S/79</p>
+                <button class="btn-producto agregar">AÑADIR AL CARRITO</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-30%</span>
+                    <img src="../img tienda/7.jpg" alt="Promo Zafral">
+                </div>
+                <h2>PROMO ZAFRAL</h2>
+                <p class="precio"><del>S/39</del> S/27</p>
+                <button class="btn-producto agregar">AÑADIR AL CARRITO</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-15%</span>
+                    <img src="../img tienda/9.jpg" alt="Pack de Especialidad">
+                </div>
+                <h2>PUMA CAFÉ PACK DE ESPECIALIDAD X6</h2>
+                <p class="precio"><del>S/260</del> S/221</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <img src="../img tienda/4.webp" alt="Pack Experiencia">
+                </div>
+                <h2>PACK EXPERIENCIA PUMA CAFÉ</h2>
+                <p class="precio">S/190</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-12%</span>
+                    <img src="../img tienda/10.jpg" alt="Premium Honey">
+                </div>
+                <h2>PUMA CAFÉ PREMIUM HONEY PROMO PACK X3</h2>
+                <p class="precio"><del>S/135</del> S/119</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-12%</span>
+                    <img src="../img tienda/11.jpg" alt="Premium Lavado">
+                </div>
+                <h2>PUMA CAFÉ PREMIUM LAVADO PROMO PACK X3</h2>
+                <p class="precio"><del>S/135</del> S/119</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-7%</span>
+                    <img src="../img tienda/12.jpg" alt="Gold Selection">
+                </div>
+                <h2>PUMA CAFÉ GOLD SELECTION PROMO PACK X3</h2>
+                <p class="precio"><del>S/165</del> S/153</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-15%</span>
+                    <img src="../img tienda/13.jpg" alt="Espresso">
+                </div>
+                <h2>PUMA CAFÉ ESPRESSO PROMO PACK X5</h2>
+                <p class="precio"><del>S/175</del> S/149</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <span class="descuento">-15%</span>
+                    <img src="../img tienda/14.jpg" alt="Gourmet">
+                </div>
+                <h2>PUMA CAFÉ GOURMET PROMO PACK X5</h2>
+                <p class="precio"><del>S/175</del> S/149</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+            <article class="producto">
+                <div class="producto-imagen">
+                    <img src="../img tienda/15.jpg" alt="Gold Selection">
+                </div>
+                <h2>PUMA CAFÉ GOLD SELECTION</h2>
+                <p class="precio">S/55</p>
+                <button class="btn-producto seleccionar">SELECCIONAR OPCIÓN</button>
+            </article>
+
+        </div>
+
+        <nav class="paginacion">
+            <a href="#" class="pagina-activa">1</a>
+            <a href="#">2</a>
+            <a href="#">Siguiente »</a>
+        </nav>
+    </section>
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-col">
+            <img src="../img/ImagologoPumaVer1_wh-1.png"
+                 alt="Puma Café" class="footer-logo-img">
+
+            <p class="company-name">
+                CENTRAL DE ORGANIZACIONES PRODUCTORAS DE
+                CAFÉ Y CACAO DEL PERÚ - CAFE PERU
+            </p>
+
+            <p class="company-ruc">RUC 20506370346</p>
+            <p class="company-address">Av. Arenales 1199, Santa Beatriz, Lima</p>
+            <p class="company-phone">
+                <i class="fab fa-whatsapp"></i> (51) 984 247 724
+            </p>
+
+            <p class="company-email">
+                <a href="mailto:ventas@centralcafeycacao.org">
+                    ventas@centralcafeycacao.org
+                </a>
+            </p>
+
+            <div class="rappi-badge">Ya estamos en
+                <span class="rappi-text">Rappi</span>
+            </div>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3 class="footer-title">Enlaces</h3>
+            <ul class="footer-links">
+                <li><a href="../index.html">Mi Cuenta</a></li>
+                <li><a href="../carpeta/tienda.html">Tienda</a></li>
+                <li><a href="../carpeta/contactanos.html">Contáctanos</a></li>
+                <li><a href="../carpeta/tostaduria.html">Tostaduría</a></li>
+                <li><a href="../carpeta/cafeteria.html">Cafetería</a></li>
+                <li><a href="#">Términos y condiciones</a></li>
+                <li><a href="#">Política de envío y cambio</a></li>
+                <li><a href="#">Política de privacidad</a></li>
+                <li><a href="#">Libro de reclamaciones</a></li>
+            </ul>
+            <div class="reclamaciones-box">
+                <a href="#"><img src="../img/libro.png" alt="Libro de reclamaciones"></a>
+            </div>
+        </div>
+
+        <div class="footer-col">
+            <h3 class="footer-title">Suscríbete al boletín</h3>
+            <form class="subscribe-form" onsubmit="event.preventDefault();">
+                <input type="email" placeholder="Email..." required>
+                <button type="submit" class="btn-enviar">ENVIAR</button>
+            </form>
+
+            <h3 class="footer-title cert-title">Certificaciones</h3>
+            <div class="certifications-grid">
+                <img src="../img/usda.png" alt="USDA Organic">
+                <img src="../img/icon.png" alt="Certificación">
+                <img src="../img/icon2.png" alt="Coffee Quality Institute">
+            </div>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>&copy; Puma Cafe 2024</p>
+    </div>
+</footer>
+
+<div class="floating-cart">
+    <div class="cart-circle">
+        <i class="fas fa-shopping-cart"></i>
+        <span class="cart-badge" id="cart-count">0</span>
+    </div>
+</div>
+
+<script src="../js/buscador.js"></script>
+</body>
+</html>
